@@ -1,7 +1,7 @@
 {
  "source": "Daten von Rebrickable.com",
  "price_source": "UVP von Brickset.com",
- "generated_at": "2026-11-23",
+ "generated_at": "2026-11-30",
  "year": 2027,
  "sets": [
   {
@@ -183,6 +183,30 @@
    "img": "https://cdn.rebrickable.com/media/sets/910073-1.jpg",
    "uvp_eur": 49.99,
    "first_seen": "2026-09-21"
+  },
+  {
+   "set_num": "77084-1",
+   "name": "P-1000",
+   "year": 2027,
+   "parts": null,
+   "theme": "Fortnite",
+   "subtheme": null,
+   "theme_id": 766,
+   "img": "https://cdn.rebrickable.com/media/sets/77084-1.jpg",
+   "uvp_eur": 89.99,
+   "first_seen": "2026-11-30"
+  },
+  {
+   "set_num": "77088-1",
+   "name": "Guaco's Tacos",
+   "year": 2027,
+   "parts": null,
+   "theme": "Fortnite",
+   "subtheme": null,
+   "theme_id": 766,
+   "img": "https://cdn.rebrickable.com/media/sets/77088-1.jpg",
+   "uvp_eur": 19.99,
+   "first_seen": "2026-11-30"
   },
   {
    "set_num": "77267-1",
@@ -459,6 +483,18 @@
    "img": "https://cdn.rebrickable.com/media/sets/67006-1.jpg",
    "uvp_eur": 99.99,
    "first_seen": "2026-10-12"
+  },
+  {
+   "set_num": "67023-1",
+   "name": "Marvel Rivals: Jeff the Land Shark",
+   "year": 2027,
+   "parts": null,
+   "theme": "Super Heroes Marvel",
+   "subtheme": null,
+   "theme_id": 696,
+   "img": "https://cdn.rebrickable.com/media/sets/67023-1.jpg",
+   "uvp_eur": 49.99,
+   "first_seen": "2026-11-30"
   },
   {
    "set_num": "72052-1",

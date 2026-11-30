@@ -1,7 +1,7 @@
 {
  "source": "Daten von Rebrickable.com",
  "price_source": "UVP von Brickset.com",
- "generated_at": "2026-11-23",
+ "generated_at": "2026-11-30",
  "year": 2026,
  "sets": [
   {
@@ -269,6 +269,18 @@
    "first_seen": null
   },
   {
+   "set_num": "40903-1",
+   "name": "Mini Poinsettias",
+   "year": 2026,
+   "parts": null,
+   "theme": "Botanicals",
+   "subtheme": null,
+   "theme_id": 769,
+   "img": "https://cdn.rebrickable.com/media/sets/40903-1.jpg",
+   "uvp_eur": null,
+   "first_seen": "2026-11-30"
+  },
+  {
    "set_num": "40916-1",
    "name": "Floral Picture Frame",
    "year": 2026,
@@ -512,7 +524,7 @@
    "set_num": "910065-1",
    "name": "Coconut Cape",
    "year": 2026,
-   "parts": 2387,
+   "parts": 2388,
    "theme": "BrickLink Designer Program",
    "subtheme": null,
    "theme_id": 719,
@@ -2564,7 +2576,7 @@
    "set_num": "21375-1",
    "name": "Godzilla",
    "year": 2026,
-   "parts": null,
+   "parts": 5363,
    "theme": "LEGO Ideas and CUUSOO",
    "subtheme": null,
    "theme_id": 576,
@@ -2588,7 +2600,7 @@
    "set_num": "40888-1",
    "name": "Godzilla Logo & Footprint",
    "year": 2026,
-   "parts": null,
+   "parts": 359,
    "theme": "LEGO Ideas and CUUSOO",
    "subtheme": null,
    "theme_id": 576,
