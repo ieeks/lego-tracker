@@ -1,7 +1,7 @@
 {
  "source": "Daten von Rebrickable.com",
  "price_source": "UVP von Brickset.com",
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-07",
  "year": 2026,
  "sets": [
   {
@@ -272,7 +272,7 @@
    "set_num": "40903-1",
    "name": "Mini Poinsettias",
    "year": 2026,
-   "parts": null,
+   "parts": 232,
    "theme": "Botanicals",
    "subtheme": null,
    "theme_id": 769,
@@ -1409,6 +1409,18 @@
    "first_seen": null
   },
   {
+   "set_num": "40904-1",
+   "name": "Festive Gingerbread Lantern",
+   "year": 2026,
+   "parts": null,
+   "theme": "Creator",
+   "subtheme": null,
+   "theme_id": 22,
+   "img": "https://cdn.rebrickable.com/media/sets/40904-1.jpg",
+   "uvp_eur": null,
+   "first_seen": "2026-12-07"
+  },
+  {
    "set_num": "40953-1",
    "name": "London Bus",
    "year": 2026,
@@ -1430,18 +1442,6 @@
    "theme_id": 22,
    "img": "https://cdn.rebrickable.com/media/sets/40954-1.jpg",
    "uvp_eur": 14.99,
-   "first_seen": null
-  },
-  {
-   "set_num": "66822-1",
-   "name": "Haunted Halloween Set",
-   "year": 2026,
-   "parts": null,
-   "theme": "Creator",
-   "subtheme": null,
-   "theme_id": 22,
-   "img": "https://cdn.rebrickable.com/media/sets/66822-1.jpg",
-   "uvp_eur": null,
    "first_seen": null
   },
   {
@@ -1916,7 +1916,7 @@
    "set_num": "43018-1",
    "name": "Lionel Messi – Celebration",
    "year": 2026,
-   "parts": 1428,
+   "parts": 1431,
    "theme": "Editions",
    "subtheme": null,
    "theme_id": 787,
@@ -2873,30 +2873,6 @@
    "first_seen": "2026-10-12"
   },
   {
-   "set_num": "40914-1",
-   "name": "Retro Jukebox",
-   "year": 2026,
-   "parts": 287,
-   "theme": "Other",
-   "subtheme": null,
-   "theme_id": 301,
-   "img": "https://cdn.rebrickable.com/media/sets/40914-1.jpg",
-   "uvp_eur": null,
-   "first_seen": "2026-11-23"
-  },
-  {
-   "set_num": "40918-1",
-   "name": "Winter Snow Globe",
-   "year": 2026,
-   "parts": 231,
-   "theme": "Other",
-   "subtheme": null,
-   "theme_id": 301,
-   "img": "https://cdn.rebrickable.com/media/sets/40918-1.jpg",
-   "uvp_eur": null,
-   "first_seen": "2026-11-23"
-  },
-  {
    "set_num": "40920-1",
    "name": "Bugs Bunny",
    "year": 2026,
@@ -3605,6 +3581,18 @@
    "first_seen": null
   },
   {
+   "set_num": "40918-1",
+   "name": "Winter Snow Globe",
+   "year": 2026,
+   "parts": 228,
+   "theme": "Seasonal",
+   "subtheme": "Christmas",
+   "theme_id": 227,
+   "img": "https://cdn.rebrickable.com/media/sets/40918-1.jpg",
+   "uvp_eur": null,
+   "first_seen": "2026-11-23"
+  },
+  {
    "set_num": "40957-1",
    "name": "Spring Wreath",
    "year": 2026,
@@ -3733,6 +3721,18 @@
    "subtheme": "Valentine",
    "theme_id": 232,
    "img": "https://cdn.rebrickable.com/media/sets/66817-1.jpg",
+   "uvp_eur": null,
+   "first_seen": null
+  },
+  {
+   "set_num": "66822-1",
+   "name": "Haunted Halloween Set",
+   "year": 2026,
+   "parts": null,
+   "theme": "Seasonal",
+   "subtheme": "Halloween",
+   "theme_id": 230,
+   "img": "https://cdn.rebrickable.com/media/sets/66822-1.jpg",
    "uvp_eur": null,
    "first_seen": null
   },
