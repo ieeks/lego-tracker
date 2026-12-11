@@ -13,6 +13,13 @@ sie ändern nur Katalogdaten, keinen Code.
 
 ---
 
+## 2026-12-11
+
+### Wartung
+- Automatischer Keepalive: tägliche Prüfung, Marker-Commit nach 50 Tagen ohne Commit und Probelauf bei Workflow-Änderungen. Keine zusätzlichen Secrets erforderlich.
+
+---
+
 ## 2026-09-14
 
 ### Geändert
