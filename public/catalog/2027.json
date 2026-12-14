@@ -1,7 +1,7 @@
 {
  "source": "Daten von Rebrickable.com",
  "price_source": "UVP von Brickset.com",
- "generated_at": "2026-12-07",
+ "generated_at": "2026-12-14",
  "year": 2027,
  "sets": [
   {
@@ -833,6 +833,42 @@
    "first_seen": "2026-12-07"
   },
   {
+   "set_num": "43057-1",
+   "name": "F1 Race Week Calendar 2027",
+   "year": 2027,
+   "parts": null,
+   "theme": "Editions",
+   "subtheme": null,
+   "theme_id": 787,
+   "img": "https://cdn.rebrickable.com/media/sets/43057-1.jpg",
+   "uvp_eur": 89.99,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "set_num": "43058-1",
+   "name": "Ferrari SF-26 F1 Car",
+   "year": 2027,
+   "parts": null,
+   "theme": "Editions",
+   "subtheme": null,
+   "theme_id": 787,
+   "img": "https://cdn.rebrickable.com/media/sets/43058-1.jpg",
+   "uvp_eur": 89.99,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "set_num": "43059-1",
+   "name": "Cadillac MAC-26 F1 Car",
+   "year": 2027,
+   "parts": null,
+   "theme": "Editions",
+   "subtheme": null,
+   "theme_id": 787,
+   "img": "https://cdn.rebrickable.com/media/sets/43059-1.jpg",
+   "uvp_eur": 89.99,
+   "first_seen": "2026-12-14"
+  },
+  {
    "set_num": "77084-1",
    "name": "P-1000",
    "year": 2027,
@@ -867,6 +903,42 @@
    "img": "https://cdn.rebrickable.com/media/sets/11392-1.jpg",
    "uvp_eur": 149.99,
    "first_seen": "2026-12-07"
+  },
+  {
+   "set_num": "11394-1",
+   "name": "French Bulldog Puppy",
+   "year": 2027,
+   "parts": null,
+   "theme": "Icons",
+   "subtheme": null,
+   "theme_id": 721,
+   "img": "https://cdn.rebrickable.com/media/sets/11394-1.jpg",
+   "uvp_eur": 129.99,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "set_num": "31222-1",
+   "name": "Vincent van Gogh – Almond Blossom",
+   "year": 2027,
+   "parts": null,
+   "theme": "LEGO Art",
+   "subtheme": null,
+   "theme_id": 709,
+   "img": "https://cdn.rebrickable.com/media/sets/31222-1.jpg",
+   "uvp_eur": 219.99,
+   "first_seen": "2026-12-14"
+  },
+  {
+   "set_num": "11391-1",
+   "name": "Clock Tower",
+   "year": 2027,
+   "parts": null,
+   "theme": "Modular Buildings",
+   "subtheme": null,
+   "theme_id": 155,
+   "img": "https://cdn.rebrickable.com/media/sets/11391-1.jpg",
+   "uvp_eur": 249.99,
+   "first_seen": "2026-12-14"
   },
   {
    "set_num": "11229-1",
@@ -1325,6 +1397,18 @@
    "first_seen": "2026-10-12"
   },
   {
+   "set_num": "67021-1",
+   "name": "Doctor Doom Collectors' Edition",
+   "year": 2027,
+   "parts": null,
+   "theme": "Super Heroes Marvel",
+   "subtheme": "Avengers",
+   "theme_id": 702,
+   "img": "https://cdn.rebrickable.com/media/sets/67021-1.jpg",
+   "uvp_eur": 149.99,
+   "first_seen": "2026-12-14"
+  },
+  {
    "set_num": "67022-1",
    "name": "Spider-Man 3 Logo: 2in1",
    "year": 2027,
@@ -1482,7 +1566,7 @@
   },
   {
    "set_num": "42243-10",
-   "name": "Mighty Machines Series 1 - Sealed Box",
+   "name": "Mighty Machines Series 2 - Sealed Box",
    "year": 2027,
    "parts": null,
    "theme": "Technic",
